@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # Smart-Meeting-Synthesizer
 
 ## Project contribution
@@ -105,3 +101,7 @@ jupyter notebook Smart_meeting_synthesizer.ipynb
 - OpenAI Whisper / SpeechRecognition for transcription
 
 - Gradio for interactive interfaces
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
